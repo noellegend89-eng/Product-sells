@@ -1,0 +1,29 @@
+[
+  {
+    "id": "wallpaper-pack",
+    "name": "Gaming Wallpaper Pack",
+    "description": "A downloadable pack of original gaming-themed wallpapers.",
+    "price": 150,
+    "type": "download",
+    "deliveryValue": "https://your-domain.example/downloads/wallpaper-pack.zip",
+    "active": true
+  },
+  {
+    "id": "gaming-guide",
+    "name": "Beginner Gaming Guide",
+    "description": "A digital PDF guide with general gaming tips.",
+    "price": 250,
+    "type": "download",
+    "deliveryValue": "https://your-domain.example/downloads/gaming-guide.pdf",
+    "active": true
+  },
+  {
+    "id": "coaching-session",
+    "name": "Gaming Coaching Session",
+    "description": "A booking confirmation for a permitted coaching service.",
+    "price": 500,
+    "type": "message",
+    "deliveryValue": "Thank you for your purchase. Reply to this email to arrange your coaching session.",
+    "active": true
+  }
+]
